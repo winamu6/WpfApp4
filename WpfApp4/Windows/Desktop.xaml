@@ -1,0 +1,36 @@
+﻿<Window x:Class="WpfApp4.Windows.Desktop"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4.Windows"
+        mc:Ignorable="d"
+        Title="ООО Велосипедка" MinHeight="900" MinWidth="1140" MaxHeight="900" MaxWidth="1140" Icon="/Resources/icon.ico">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="159"/>
+            <RowDefinition Height="725"/>
+        </Grid.RowDefinitions>
+
+        <Image Source="/Resources/icon.png" Margin="10,10,937,26" Stretch="Fill"/>
+
+        <Button x:Name="BackBtn" 
+                Content="Назад" Style="{StaticResource MainBtn}" 
+                Margin="570,103,370,26" Click="BackBtn_Click"/>
+
+        <Button x:Name="ToDesktopBtn" 
+                Content="На главную" Style="{StaticResource MainBtn}" 
+                Margin="859,103,81,26" Click="ToDesktopBtn_Click"/>
+
+        <Label x:Name="LoginInfo" 
+               Grid.Row="0" 
+               Style="{StaticResource MainLbl}" Margin="570,50,81,79"
+               Width="490"/>
+
+        <Frame x:Name="DesktopFrame" 
+               Grid.Row="1" 
+               NavigationUIVisibility="Hidden" 
+               VerticalAlignment="Center" 
+               HorizontalAlignment="Center"/>
+    </Grid>
+</Window>
